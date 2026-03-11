@@ -1,0 +1,61 @@
+body{
+    background-image: url(rakušánek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.scroll-text{
+    background: rgba(200, 19, 19, 0.5);
+    width: 50%;
+    text-align: center;
+    border-radius: 12px;
+}
+.h1 {
+    background: rgba(0, 231, 0, 0.5);
+width: 50%;
+text-align: center;
+margin: 0 auto;
+border-radius: 75px;
+border: solid;
+ 
+ 
+}
+.alpha, .opacity {
+    padding: 16px;
+    margin: 12px;
+    border: 2px solid black;
+    border-radius: 12px;
+    max-width: 720px;
+   
+}
+.alpha {
+    background-color: rgba(0, 231, 0, 0.5);
+}
+ 
+.opacity {
+ 
+ 
+    background-color: chartreuse;
+    opacity: .7;
+}
+ 
+.g {
+    width: 200px;
+    height: 200px;
+    border: 1px solid;
+    display: grid;
+    place-items: center;
+    margin: 10px auto;
+ 
+}
+ 
+.linear {
+ 
+    background-image: linear-gradient(to right, red, orange);
+ 
+}
+ 
+.radial {
+ 
+    background-image: radial-gradient(red 20%, orange);
+}
